@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure Fresh Milk Co.</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General Styles */
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #ffffff;
+            background-image: url("cow.jpg");
+            background-repeat: repeat;
+        }
+        
+        a {
+            text-decoration: none;
+            color: #0066cc;
+        }
+        
+        a:hover {
+            color: #00509e;
+        }
+        
+        /* Header Styles */
+        header {
+            padding: 20px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            background-color: #fff; /* Background color of the navbar */
+            border-bottom: 1px solid #ddd; /* Border at the bottom of the navbar */
+        }
+
+        .navbar .logo img {
+            padding-top: 0px;
+            height: 50px;
+            width: 200px;
+        }
+
+        .navbar .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            font-size: 1.1em;
+            color: #333;
+            padding: 10px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: #0066cc;
+            color: #fff;
+            border-radius: 5px;
+        }
+
+        .hero-section {
+            position: relative;
+            text-align: center;
+            color: #fff;
+        }
+        
+        .hero-section img {
+            width: 100%;
+            height: auto;
+            opacity: 0.7;
+        }
+        
+        .hero-section h1 {
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 3em;
+            margin: 0;
+            color: gold;
+        }
+        
+        .hero-section p {
+            position: absolute;
+            top: 55%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 1.5em;
+            color: gold;
+        }
+        
+        .hero-section .btn {
+            position: absolute;
+            top: 70%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: #0066cc;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        
+        .hero-section .btn:hover {
+            background-color: #00509e;
+        }
+
+        /* Moving Text */
+        .moving-text {
+            background-color: #333;
+            color: #fff;
+            padding: 10px 0;
+            font-size: 1.2em;
+            text-align: center;
+            margin-top: 10px; /* Added margin for space */
+        }
+
+        .product img {
+            width: 30%;
+            height: 30%;
+        }
+        
+        /* Main Content Styles */
+        main {
+            padding: 20px;
+        }
+        
+        .intro, .featured-products, .latest-news {
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            border-bottom: 2px solid #0066cc;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            color: #0066cc;
+        }
+        
+        .featured-products .product, .latest-news article {
+            margin-bottom: 20px;
+        }
+        
+        .featured-products .product img, .latest-news article img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        
+        .featured-products .product h3, .latest-news article h3 {
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+        
+        /* Footer Styles */
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+        
+        footer .contact-info {
+            margin-bottom: 10px;
+        }
+        
+        footer p, footer a {
+            color: #fff;
+        }
+        
+        footer a:hover {
+            color: #ddd;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2em;
+            }
+        
+            .hero-section p {
+                font-size: 1.2em;
+            }
+        
+            .hero-section .btn {
+                font-size: 0.9em;
+            }
+        
+            .featured-products .product, .latest-news article {
+                text-align: center;
+            }
+
+            .navbar {
+                flex-direction: column;
+                align-items: flex-start;
+                padding-top: 10px;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 10px;
+                margin-top: 10px;
+            }
+        }
+
+        /* Additional Margin Styles */
+        .hero-section {
+            margin-bottom: 20px; /* Space between hero section and moving text */
+        }
+
+        .moving-text {
+            margin-bottom: 20px; /* Space between moving text and navbar */
+        }
+
+        .navbar {
+            margin-bottom: 20px; /* Space between navbar and main content */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        
+        <div class="hero-section">
+            <h1>GOWSHIKA MILK</h1>
+        </div>
+        <div class="moving-text">
+            <marquee>Paal cane oda vanga paal vangitu poonga....</marquee>
+        </div>
+        <div class="navbar">
+            <div class="logo">
+                <img src="milk logo.jpg" alt="Pure Fresh Milk Co. Logo">
+            </div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#featured-products">Featured Products</a>
+                <a href="#latest-news">Latest News</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <section class="intro" id="about">
+            <h2>About Us</h2>
+            <p>Pure Fresh Milk Co. has been providing high-quality milk products for over 20 years. Our commitment to quality and sustainability ensures that you get the best milk possible.</p>
+        </section>
+        <section class="featured-products" id="featured-products">
+            <h2>Featured Products</h2>
+            <div class="product">
+                <img src="orgainc.jpg" alt="Organic Milk" style="width:30%;height:30%;padding-left:35%">
+                <h3 style="text-align: center;">Organic Milk</h3>
+                <p style="text-align: center;">Pure, organic milk from grass-fed cows.</p>
+            </div>
+            <div class="product">
+                <img src="flavoured.jpg" alt="Flavored Milk" style="width:30%;height:30%;padding-left:35%">
+                <h3 style="text-align: center;">Flavored Milk</h3>
+                <p style="text-align: center;">Delicious flavored milk in chocolate, strawberry, and more.</p>
+            </div>
+        </section>
+        <section class="latest-news" id="latest-news">
+            <h2>Latest News</h2>
+            <article>
+                <h3>New Product Launch</h3>
+                <p>We are excited to announce the launch of our new dairy-free almond milk.</p>
+                <a href="blog.html">Read more</a>
+            </article>
+            <article>
+                <h3>Farm Open Day</h3>
+                <p>Join us for a tour of our farm and see how we produce our fresh milk.</p>
+                <a href="blog.html">Read more</a>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <div class="contact-info">
+            <p>Contact us: +91 7305842119 | gowshikafreshmilk.com</p>
+            <p>Follow us on:</p>
+            <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>
